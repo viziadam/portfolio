@@ -5,12 +5,13 @@ require('dotenv').config();
 
 // Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyAdIIh3QscNAKaVPKt1qFUmrVopsZG97Uo",
-  authDomain: "portfolio-dhruv-patel.firebaseapp.com",
-  projectId: "portfolio-dhruv-patel",
-  storageBucket: "portfolio-dhruv-patel.firebasestorage.app",
-  messagingSenderId: "762157838251",
-  appId: "1:762157838251:web:2e65180fe9969edfa96cee"
+  apiKey: "AIzaSyDV1l-Gv5EJmWRrumoHoILv6Gy-jZhie0U",
+  authDomain: "portfolio-2ce68.firebaseapp.com",
+  projectId: "portfolio-2ce68",
+  storageBucket: "portfolio-2ce68.firebasestorage.app",
+  messagingSenderId: "836836157513",
+  appId: "1:836836157513:web:1024890fe832c1e097f798",
+  measurementId: "G-7F7Y5N3808"
 };
  
 // Validate environment variables
@@ -85,8 +86,8 @@ async function createAdminUser() {
     // Validate environment
     // validateEnvironment();
 
-    const email = "dhruvpatel16120@gmail.com";
-    const password = "Root@123";
+    const email = "vizi.adam913@gmail.com";
+    const password = "Password@123";
     const role = "super_admin";
 
     // Validate email
